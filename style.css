@@ -1,0 +1,93 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.top-header{
+    background-color: green;
+    display: flex;
+}
+.top-header-h2 >h2{
+    background-color: green;
+    color: white;
+    font-family: Montserrat, sans-serif;
+    font-size: 20px;
+    padding: 10px 80px 0px 80px;
+}
+.top-header-link{
+    display: flex;
+    flex-direction: row;
+    padding: 10px 0px;
+}
+.nemours >a{
+    color: white;
+    border-right: 1px solid white;
+    
+}
+.doctor >a{
+    color: white;
+    border-right: 1px solid white;
+}
+.location >a{
+    color: white; 
+}
+.second-header{
+    display: flex;
+    flex-direction: row;
+    background-color: white;
+}
+.header-image{
+    padding: 10px 80px;
+    display: flex;
+}
+.sing-in{
+    padding: 0px 0px 0px 700px;
+}
+.second-header-link{
+    padding: 10px 80px;
+    display: flex;
+}
+.parent >a{
+    color: black;
+    text-decoration: none;
+}
+.teens >a{
+    color: black;
+    text-decoration: none;
+}
+.kids >a{
+    color: black;
+    text-decoration: none;
+}
+.educators >a{
+    color: black;
+    text-decoration: none;
+}
+.sing-in >a{
+    color: gray;
+    background-color: white;
+    border: white 1px solid;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 200;
+    padding: 0px 20px;
+}
+.sing-in:hover{
+    color: green;
+    transition: 0.5s ease-in-out;
+}
+.search >a{
+    color: gray;
+    background-color: white;
+    border: white 1px solid;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 200;
+    padding: 0px 20px;
+}
+.search:hover{
+    color: green;
+    transition: 0.5s ease-in-out;
+}
